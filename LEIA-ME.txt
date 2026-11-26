@@ -1,0 +1,22 @@
+VERUM PSICOLOGIA — ATUALIZAÇÃO 1.6
+Menu Floating Glass Premium sobreposto abaixo do cabeçalho, rolagem bloqueada durante abertura, navegação com foco e Escape, CTA de contato, FAQ animada e margens de segurança. Preserve o modo demonstrativo e configure contatos reais apenas após verificação.
+
+VERUM PSICOLOGIA — MVP comercial independente
+
+1. Extraia todos os arquivos do ZIP para uma pasta nova (não substitua o projeto React existente).
+2. Abra index.html no Chrome ou Edge. Não é necessário npm, Codex ou servidor.
+3. Para publicar, envie o conteúdo da pasta para um host estático. Mantenha assets/, config.js, app.js e style.css junto de index.html.
+4. Para personalizar, copie a pasta e edite config.js e as imagens. Revise também os textos fixos de index.html, descrições alternativas, metadados, flexões e modalidades. Use somente dados e fotos autorizados. O modo real requer CRP, número de WhatsApp verificado e revisão antes de publicação. A demo mantém noindex; a indexação de cada site real requer ajuste explícito.
+5. Fontes Cormorant Garamond e Manrope são carregadas via Google Fonts; sem conexão, fontes locais de fallback são utilizadas. Não há backend, formulário clínico ou rastreamento implementado.
+6. Testes: sintaxe JS validada com node --check. Teste visual automatizado bloqueado pelas políticas do navegador do ambiente. Faça revisão desktop e mobile antes de publicar.
+
+Esta versão usa HTML/CSS/JS puro, independente da base React/Vite original. Não sobrescreve o trabalho do Codex. Imagens geradas no ChatGPT, convertidas a WebP; os originais ficam no projeto original.
+
+MVP 1.1 — Motion: entradas por rolagem, navegação fixa, progresso, hover e widget flutuante. A demonstração não envia mensagens clínicas. Para ativar contato comercial, configure contatoVerum com seu link https://wa.me/55... autorizado. Para cliente real, configure demonstracao=false, crp, whatsapp (somente dígitos) e whatsappVerificado=true após verificar titularidade. Atualizada a fotografia ilustrativa de sessão.
+
+Versão 1.2: revisão editorial, temas ampliados, abordagem de escuta, três etapas do primeiro encontro, oito perguntas frequentes e rodapé centralizado. A demonstração não recebe pacientes; o aviso permanece no rodapé e no widget antes do contato. Personalize os novos campos em config.js. Nenhuma credencial foi inventada.
+
+
+Versão 1.3: rodapé institucional responsivo com CRP explicitamente ilustrativo, localização regional de demonstração na Gleba Palhano, link para mapa da região e ícones de Instagram, WhatsApp e e-mail. Não há endereço clínico fictício ou links para contas não verificadas. Os contatos reais e a localização são configuráveis em config.js. As três etapas do primeiro encontro foram revisadas conforme aprovação.
+
+Versão 1.4: áreas de apoio em verde-oliva e marfim, com detalhes areia; rodapé compacto com localização regional, ícones e aviso demonstrativo em linha inferior. Mantidos os contatos demonstrativos e as demais seções.
